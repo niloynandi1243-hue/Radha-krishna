@@ -1,0 +1,5 @@
+invoice_date,charge_type,name,charge,rate,usage,cost
+2026-December,Services,Gupykantavedio,Free,$0.0000/hr,14.65,$0.00
+2026-December,Services,Gupykantavedio,Outgoing Bandwidth,—,0 GB,—
+2026-December,Services,Gupykantavedio,Private Link,—,0 GB,—
+2026-December,Pipeline Minutes,Build: Starter,Starter,"$5/1,000 minutes",0 minutes,$0.00
